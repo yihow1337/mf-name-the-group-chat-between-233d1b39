@@ -1,0 +1,9 @@
+# build / run output
+output/
+/tmp-run*/
+*.pyc
+__pycache__/
+
+# editors & OS cruft
+.DS_Store
+*.swp
